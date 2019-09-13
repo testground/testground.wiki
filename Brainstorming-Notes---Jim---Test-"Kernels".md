@@ -1,3 +1,8 @@
+# Context
+
+These are some brainstorming notes that I made during a personal "mapping exercise" -- to help
+guide what initial sets of test cases we should invest time in.
+
 # PL Mission
 
 > We drive breakthroughs in computing and internet technology to push humanity forward.
